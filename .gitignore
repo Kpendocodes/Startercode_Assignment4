@@ -1,0 +1,15 @@
+dist/
+build/
+*.egg-info/
+build-env/
+clean-env/
+__pycache__/
+.pytest_cache/
+.vs/
+dist/
+build/
+*.egg-info/
+build-env/
+clean-env/
+__pycache__/
+.pytest_cache/
